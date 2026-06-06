@@ -1,0 +1,10 @@
+/* 画面全体を使ってゲームを表示するための設定 */
+body {
+    margin: 0;
+    overflow: hidden; /* スクロールバーを出さない */
+    background-color: #ffffff; /* 背景を白に */
+}
+
+#gameCanvas {
+    display: block; /* 余計な隙間をなくす */
+}
